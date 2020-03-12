@@ -7,6 +7,7 @@ This project is to create JSON files to use with APIs to display different types
 * Articles
 * Videos
 * People to follow
+* Twitter accounts
 
 TODO
 * Build visualization layer so that humans can read it
